@@ -104,6 +104,22 @@ To update to a newer version:
    - `*.js` files → `public/javascripts/`
 3. Update version numbers in your HTML files
 
+## Deploying to Vercel
+
+This project is configured for Vercel deployment:
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+Once deployed, update the CDN URL in:
+- The skill file at `~/.cursor/skills/govuk-prototype/SKILL.md`
+- Any prototypes using the CDN
+
 ## License
 
 MIT
