@@ -38,10 +38,10 @@ Use the coloured versions (`-white`, `-grey`) with `<img>` tags for simplicity. 
 
 Always include SRI hashes when loading assets from the CDN to protect against tampering:
 
-| Asset      | SRI Hash (SHA-384)                                                           |
-| ---------- | ---------------------------------------------------------------------------- |
-| CSS        | `sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP`    |
-| JavaScript | `sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86`    |
+| Asset      | SRI Hash (SHA-384)                                                        |
+| ---------- | ------------------------------------------------------------------------- |
+| CSS        | `sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP` |
+| JavaScript | `sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86` |
 
 **Important**: When loading assets cross-origin, include both `integrity` and `crossorigin="anonymous"` attributes.
 
