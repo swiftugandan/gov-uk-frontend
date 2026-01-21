@@ -34,6 +34,17 @@ The CDN provides these static assets:
 
 Use the coloured versions (`-white`, `-grey`) with `<img>` tags for simplicity. The `currentColor` versions are for inline SVG if you need dynamic colour inheritance.
 
+## Security: Subresource Integrity (SRI)
+
+Always include SRI hashes when loading assets from the CDN to protect against tampering:
+
+| Asset      | SRI Hash (SHA-384)                                                           |
+| ---------- | ---------------------------------------------------------------------------- |
+| CSS        | `sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP`    |
+| JavaScript | `sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86`    |
+
+**Important**: When loading assets cross-origin, include both `integrity` and `crossorigin="anonymous"` attributes.
+
 ## Quick Start
 
 Create a new prototype file with this template:
@@ -48,6 +59,8 @@ Create a new prototype file with this template:
     <link
       rel="stylesheet"
       href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
+      integrity="sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP"
+      crossorigin="anonymous"
     />
     <link
       rel="icon"
@@ -241,7 +254,11 @@ Create a new prototype file with this template:
       </div>
     </footer>
 
-    <script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
+    <script
+      src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"
+      integrity="sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86"
+      crossorigin="anonymous"
+    ></script>
     <script>
       window.GOVUKFrontend.initAll();
     </script>
@@ -541,6 +558,45 @@ Add to form groups with errors:
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-two-thirds">Main content</div>
   <div class="govuk-grid-column-one-third">Sidebar</div>
+</div>
+```
+
+## Prototype Banner (Required for User Testing)
+
+When testing prototypes with real users, add a clear banner to indicate this is not a real government service:
+
+```html
+<!-- Add immediately after opening <body> tag -->
+<div style="background-color: #f47738; padding: 10px; text-align: center;">
+  <strong style="color: #fff; font-family: 'GDS Transport', arial, sans-serif;">
+    This is a prototype – your information will not be saved
+  </strong>
+</div>
+```
+
+Or use the GOV.UK notification banner pattern:
+
+```html
+<div
+  class="govuk-notification-banner"
+  role="region"
+  aria-labelledby="prototype-banner-title"
+  style="background-color: #f47738; border-color: #f47738;"
+>
+  <div class="govuk-notification-banner__header" style="border-color: #f47738;">
+    <h2
+      class="govuk-notification-banner__title"
+      id="prototype-banner-title"
+      style="color: #fff;"
+    >
+      Prototype
+    </h2>
+  </div>
+  <div class="govuk-notification-banner__content">
+    <p class="govuk-notification-banner__heading" style="color: #fff;">
+      This is not a real government service. Do not enter personal information.
+    </p>
+  </div>
 </div>
 ```
 
