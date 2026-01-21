@@ -1,18 +1,6 @@
 # GOV.UK Frontend CDN
 
-A local CDN server for GOV.UK Frontend assets. Use this to serve GOV.UK Design System styles and scripts to standalone HTML/CSS/JS prototypes.
-
-## Quick Start
-
-```bash
-# Install dependencies
-pnpm install
-
-# Start the CDN server
-pnpm dev
-```
-
-The server runs at **http://localhost:3000**
+A CDN server for GOV.UK Frontend assets hosted at **https://gov-uk-frontend-two.vercel.app**. Use this to serve GOV.UK Design System styles and scripts to standalone HTML/CSS/JS prototypes.
 
 ## Usage in HTML Prototypes
 
@@ -29,7 +17,7 @@ Add these tags to any HTML file to use GOV.UK Frontend:
     <!-- GOV.UK Frontend CSS from CDN -->
     <link
       rel="stylesheet"
-      href="http://localhost:3000/stylesheets/govuk-frontend-5.14.0.min.css"
+      href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
     />
   </head>
   <body class="govuk-template__body">
@@ -40,13 +28,25 @@ Add these tags to any HTML file to use GOV.UK Frontend:
     <!-- Your content here -->
 
     <!-- GOV.UK Frontend JS from CDN -->
-    <script src="http://localhost:3000/javascripts/govuk-frontend-5.14.0.min.js"></script>
+    <script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
     <script>
       window.GOVUKFrontend.initAll();
     </script>
   </body>
 </html>
 ```
+
+## Local Development
+
+```bash
+# Install dependencies
+pnpm install
+
+# Start the CDN server locally
+pnpm dev
+```
+
+The local server runs at **http://localhost:3000**
 
 ## Available Assets
 
@@ -71,12 +71,12 @@ All assets include CORS headers (`Access-Control-Allow-Origin: *`) for cross-ori
 
 ## Example Prototypes
 
-The server includes working examples at:
+The CDN includes working examples at:
 
-- **[/examples/journey.html](http://localhost:3000/examples/journey.html)** - Complete multi-step journey (recommended starting point)
-- [/examples/basic.html](http://localhost:3000/examples/basic.html) - Basic page template
-- [/examples/form.html](http://localhost:3000/examples/form.html) - Form with inputs
-- [/examples/components.html](http://localhost:3000/examples/components.html) - Component showcase (accordion, tabs, etc.)
+- **[/examples/journey.html](https://gov-uk-frontend-two.vercel.app/examples/journey.html)** - Complete multi-step journey (recommended starting point)
+- [/examples/basic.html](https://gov-uk-frontend-two.vercel.app/examples/basic.html) - Basic page template
+- [/examples/form.html](https://gov-uk-frontend-two.vercel.app/examples/form.html) - Form with inputs
+- [/examples/components.html](https://gov-uk-frontend-two.vercel.app/examples/components.html) - Component showcase (accordion, tabs, etc.)
 
 ### Journey Example Features
 
@@ -93,16 +93,16 @@ Copy `journey.html` as a starting point for prototyping complete services.
 
 ## Working with External HTML Files
 
-If your HTML files are served from a different origin (e.g., opening files directly or another server), the CDN's CORS headers allow cross-origin requests.
+The CDN includes CORS headers (`Access-Control-Allow-Origin: *`) so you can use it from any origin, including local HTML files opened directly in your browser.
 
 Example with a file on your desktop:
 
 ```html
 <link
   rel="stylesheet"
-  href="http://localhost:3000/stylesheets/govuk-frontend-5.14.0.min.css"
+  href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
 />
-<script src="http://localhost:3000/javascripts/govuk-frontend-5.14.0.min.js"></script>
+<script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
 ```
 
 ## Scripts
@@ -126,7 +126,9 @@ To update to a newer version:
 
 ## Deploying to Vercel
 
-This project is configured for Vercel deployment:
+This project is deployed to Vercel at **https://gov-uk-frontend-two.vercel.app**
+
+To deploy your own instance:
 
 ```bash
 # Install Vercel CLI
@@ -135,11 +137,6 @@ npm i -g vercel
 # Deploy
 vercel
 ```
-
-Once deployed, update the CDN URL in:
-
-- The skill file at `~/.cursor/skills/govuk-prototype/SKILL.md`
-- Any prototypes using the CDN
 
 ## License
 

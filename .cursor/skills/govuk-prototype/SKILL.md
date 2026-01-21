@@ -10,7 +10,7 @@ Build GOV.UK Design System prototypes as single HTML files using the hosted CDN.
 ## CDN Base URL
 
 ```
-https://gov-uk-frontend.vercel.app
+https://gov-uk-frontend-two.vercel.app
 ```
 
 Update this URL if using a different deployment.
@@ -47,11 +47,11 @@ Create a new prototype file with this template:
     <title>[Service Name] - GOV.UK</title>
     <link
       rel="stylesheet"
-      href="https://gov-uk-frontend.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
+      href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
     />
     <link
       rel="icon"
-      href="https://gov-uk-frontend.vercel.app/assets/images/favicon.ico"
+      href="https://gov-uk-frontend-two.vercel.app/assets/images/favicon.ico"
     />
   </head>
   <body class="govuk-template__body">
@@ -70,7 +70,7 @@ Create a new prototype file with this template:
             <span class="govuk-header__logotype">
               <img
                 class="govuk-header__logotype-crown"
-                src="https://gov-uk-frontend.vercel.app/assets/images/govuk-crown-white.svg"
+                src="https://gov-uk-frontend-two.vercel.app/assets/images/govuk-crown-white.svg"
                 alt=""
                 aria-hidden="true"
                 width="32"
@@ -214,7 +214,7 @@ Create a new prototype file with this template:
             </ul>
             <img
               class="govuk-footer__licence-logo"
-              src="https://gov-uk-frontend.vercel.app/assets/images/govuk-ogl-logo-grey.svg"
+              src="https://gov-uk-frontend-two.vercel.app/assets/images/govuk-ogl-logo-grey.svg"
               alt=""
               aria-hidden="true"
               width="41"
@@ -241,7 +241,7 @@ Create a new prototype file with this template:
       </div>
     </footer>
 
-    <script src="https://gov-uk-frontend.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
+    <script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
     <script>
       window.GOVUKFrontend.initAll();
     </script>
@@ -546,6 +546,6 @@ Add to form groups with errors:
 
 ## Reference
 
-- Full journey example: https://gov-uk-frontend.vercel.app/examples/journey.html
+- Full journey example: https://gov-uk-frontend-two.vercel.app/examples/journey.html
 - GOV.UK Design System: https://design-system.service.gov.uk/
 - Components reference: https://design-system.service.gov.uk/components/

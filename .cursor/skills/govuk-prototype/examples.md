@@ -26,7 +26,7 @@ A full journey file follows this structure:
     <footer class="govuk-footer">...</footer>
 
     <!-- CDN JavaScript -->
-    <script src="https://gov-uk-frontend.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
+    <script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
 
     <script>
       // ============== STATE ==============
