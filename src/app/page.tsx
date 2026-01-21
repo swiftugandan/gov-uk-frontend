@@ -5,8 +5,8 @@ export default function Home() {
     <main>
       <h1>GOV.UK Frontend CDN</h1>
       <p>
-        This server provides GOV.UK Frontend v5.9.0 assets for use in HTML/CSS/JS
-        prototypes.
+        This server provides GOV.UK Frontend v5.14.0 assets for use in
+        HTML/CSS/JS prototypes.
       </p>
 
       <h2>Available Assets</h2>
@@ -27,13 +27,13 @@ export default function Home() {
           <tr style={{ borderBottom: "1px solid #ccc" }}>
             <td style={{ padding: "0.5rem" }}>Stylesheet</td>
             <td style={{ padding: "0.5rem" }}>
-              <code>/stylesheets/govuk-frontend-5.9.0.min.css</code>
+              <code>/stylesheets/govuk-frontend-5.14.0.min.css</code>
             </td>
           </tr>
           <tr style={{ borderBottom: "1px solid #ccc" }}>
             <td style={{ padding: "0.5rem" }}>JavaScript</td>
             <td style={{ padding: "0.5rem" }}>
-              <code>/javascripts/govuk-frontend-5.9.0.min.js</code>
+              <code>/javascripts/govuk-frontend-5.14.0.min.js</code>
             </td>
           </tr>
           <tr style={{ borderBottom: "1px solid #ccc" }}>
@@ -67,10 +67,10 @@ export default function Home() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Prototype</title>
-  <link rel="stylesheet" href="${baseUrl}/stylesheets/govuk-frontend-5.9.0.min.css">
+  <link rel="stylesheet" href="${baseUrl}/stylesheets/govuk-frontend-5.14.0.min.css">
 </head>
 <body class="govuk-template__body">
-  <script src="${baseUrl}/javascripts/govuk-frontend-5.9.0.min.js"></script>
+  <script src="${baseUrl}/javascripts/govuk-frontend-5.14.0.min.js"></script>
   <script>window.GOVUKFrontend.initAll()</script>
   
   <!-- Your content here -->
@@ -85,7 +85,8 @@ export default function Home() {
           <a href="/examples/journey.html">
             <strong>Complete journey example</strong>
           </a>{" "}
-          - Full multi-step service with validation, state management, and mock API
+          - Full multi-step service with validation, state management, and mock
+          API
         </li>
         <li>
           <a href="/examples/basic.html">Basic page template</a>

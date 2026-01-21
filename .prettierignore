@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+.next/
+out/
+
+# CDN assets (minified/vendor files)
+public/stylesheets/
+public/javascripts/
+public/assets/
+
+# Lock files
+pnpm-lock.yaml
