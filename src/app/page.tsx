@@ -67,10 +67,19 @@ export default function Home() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Prototype</title>
-  <link rel="stylesheet" href="${baseUrl}/stylesheets/govuk-frontend-5.14.0.min.css">
+  <link
+    rel="stylesheet"
+    href="${baseUrl}/stylesheets/govuk-frontend-5.14.0.min.css"
+    integrity="sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP"
+    crossorigin="anonymous"
+  >
 </head>
 <body class="govuk-template__body">
-  <script src="${baseUrl}/javascripts/govuk-frontend-5.14.0.min.js"></script>
+  <script
+    src="${baseUrl}/javascripts/govuk-frontend-5.14.0.min.js"
+    integrity="sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86"
+    crossorigin="anonymous"
+  ></script>
   <script>window.GOVUKFrontend.initAll()</script>
   
   <!-- Your content here -->

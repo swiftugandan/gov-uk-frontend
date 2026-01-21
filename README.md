@@ -14,10 +14,12 @@ Add these tags to any HTML file to use GOV.UK Frontend:
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>My Prototype</title>
 
-    <!-- GOV.UK Frontend CSS from CDN -->
+    <!-- GOV.UK Frontend CSS from CDN with SRI -->
     <link
       rel="stylesheet"
       href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
+      integrity="sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP"
+      crossorigin="anonymous"
     />
   </head>
   <body class="govuk-template__body">
@@ -27,8 +29,12 @@ Add these tags to any HTML file to use GOV.UK Frontend:
 
     <!-- Your content here -->
 
-    <!-- GOV.UK Frontend JS from CDN -->
-    <script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
+    <!-- GOV.UK Frontend JS from CDN with SRI -->
+    <script
+      src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"
+      integrity="sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86"
+      crossorigin="anonymous"
+    ></script>
     <script>
       window.GOVUKFrontend.initAll();
     </script>
@@ -101,8 +107,14 @@ Example with a file on your desktop:
 <link
   rel="stylesheet"
   href="https://gov-uk-frontend-two.vercel.app/stylesheets/govuk-frontend-5.14.0.min.css"
+  integrity="sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP"
+  crossorigin="anonymous"
 />
-<script src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"></script>
+<script
+  src="https://gov-uk-frontend-two.vercel.app/javascripts/govuk-frontend-5.14.0.min.js"
+  integrity="sha384-/dKQjg4lP+OqjwQnmatYeY4u4J4YRDZNOXUA2PgXjjUl3V7//dtE9p3zWmHDgA86"
+  crossorigin="anonymous"
+></script>
 ```
 
 ## Scripts
