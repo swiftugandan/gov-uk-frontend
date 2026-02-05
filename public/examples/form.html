@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="govuk-template">
+<html lang="en" class="govuk-template govuk-template--rebranded">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,8 +12,24 @@
       integrity="sha384-z4I1LOAm2FXR2Tnq4+/zI5YX7S5hXIx41IF/aE9ZsyqgDhujVnObtxwA2YK9s+JP"
       crossorigin="anonymous"
     />
-    <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48" />
-    <meta name="theme-color" content="#0b0c0c" />
+    <meta name="theme-color" content="#1d70b8" />
+    <link rel="icon" sizes="48x48" href="/assets/rebrand/images/favicon.ico" />
+    <link
+      rel="icon"
+      sizes="any"
+      href="/assets/rebrand/images/favicon.svg"
+      type="image/svg+xml"
+    />
+    <link
+      rel="mask-icon"
+      href="/assets/rebrand/images/govuk-icon-mask.svg"
+      color="#1d70b8"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/assets/rebrand/images/govuk-icon-180.png"
+    />
+    <link rel="manifest" href="/assets/rebrand/manifest.json" />
   </head>
   <body class="govuk-template__body">
     <script>
@@ -31,17 +47,13 @@
       <div class="govuk-header__container govuk-width-container">
         <div class="govuk-header__logo">
           <a href="/" class="govuk-header__link govuk-header__link--homepage">
-            <span class="govuk-header__logotype">
-              <img
-                class="govuk-header__logotype-crown"
-                src="/assets/images/govuk-crown-white.svg"
-                alt=""
-                aria-hidden="true"
-                width="32"
-                height="30"
-              />
-              <span class="govuk-header__logotype-text"> GOV.UK</span>
-            </span>
+            <img
+              src="/assets/images/govuk-logo-white.svg"
+              alt="GOV.UK"
+              class="govuk-header__logotype"
+              width="162"
+              height="30"
+            />
           </a>
         </div>
         <div class="govuk-header__content">
@@ -57,7 +69,7 @@
       <div class="govuk-phase-banner">
         <p class="govuk-phase-banner__content">
           <strong class="govuk-tag govuk-phase-banner__content__tag"
-            >Beta</strong
+            >Prototype</strong
           >
           <span class="govuk-phase-banner__text">
             This is a new service – your
@@ -333,6 +345,14 @@
 
     <footer class="govuk-footer">
       <div class="govuk-width-container">
+        <img
+          src="/assets/images/govuk-crown-footer.svg"
+          alt=""
+          aria-hidden="true"
+          class="govuk-footer__crown"
+          width="32"
+          height="30"
+        />
         <div class="govuk-footer__navigation">
           <div class="govuk-footer__section govuk-grid-column-two-thirds">
             <h2 class="govuk-footer__heading govuk-heading-m">

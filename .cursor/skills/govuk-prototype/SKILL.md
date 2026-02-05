@@ -19,18 +19,20 @@ Update this URL if using a different deployment.
 
 The CDN provides these static assets:
 
-| Asset              | Path                                         |
-| ------------------ | -------------------------------------------- |
-| CSS                | `/stylesheets/govuk-frontend-5.14.0.min.css` |
-| JavaScript         | `/javascripts/govuk-frontend-5.14.0.min.js`  |
-| Favicon (ICO)      | `/assets/images/favicon.ico`                 |
-| Favicon (SVG)      | `/assets/images/favicon.svg`                 |
-| Crown (white)      | `/assets/images/govuk-crown-white.svg`       |
-| Crown (inherit)    | `/assets/images/govuk-crown.svg`             |
-| OGL logo (grey)    | `/assets/images/govuk-ogl-logo-grey.svg`     |
-| OGL logo (inherit) | `/assets/images/govuk-ogl-logo.svg`          |
-| Full crest         | `/assets/images/govuk-crest.svg`             |
-| Fonts              | `/assets/fonts/`                             |
+| Asset               | Path                                         |
+| ------------------- | -------------------------------------------- |
+| CSS                 | `/stylesheets/govuk-frontend-5.14.0.min.css` |
+| JavaScript          | `/javascripts/govuk-frontend-5.14.0.min.js`  |
+| Favicon (ICO)       | `/assets/images/favicon.ico`                 |
+| Favicon (SVG)       | `/assets/images/favicon.svg`                 |
+| GOV.UK logo (white) | `/assets/images/govuk-logo-white.svg`        |
+| Crown (white)       | `/assets/images/govuk-crown-white.svg`       |
+| Crown (footer)      | `/assets/images/govuk-crown-footer.svg`      |
+| Crown (inherit)     | `/assets/images/govuk-crown.svg`             |
+| OGL logo (grey)     | `/assets/images/govuk-ogl-logo-grey.svg`     |
+| OGL logo (inherit)  | `/assets/images/govuk-ogl-logo.svg`          |
+| Full crest          | `/assets/images/govuk-crest.svg`             |
+| Fonts               | `/assets/fonts/`                             |
 
 Use the coloured versions (`-white`, `-grey`) with `<img>` tags for simplicity. The `currentColor` versions are for inline SVG if you need dynamic colour inheritance.
 
@@ -80,17 +82,13 @@ Create a new prototype file with this template:
       <div class="govuk-header__container govuk-width-container">
         <div class="govuk-header__logo">
           <a href="#" class="govuk-header__link govuk-header__link--homepage">
-            <span class="govuk-header__logotype">
-              <img
-                class="govuk-header__logotype-crown"
-                src="https://gov-uk-frontend-two.vercel.app/assets/images/govuk-crown-white.svg"
-                alt=""
-                aria-hidden="true"
-                width="32"
-                height="30"
-              />
-              <span class="govuk-header__logotype-text"> GOV.UK</span>
-            </span>
+            <img
+              src="https://gov-uk-frontend-two.vercel.app/assets/images/govuk-logo-white.svg"
+              alt="GOV.UK"
+              class="govuk-header__logotype"
+              width="162"
+              height="30"
+            />
           </a>
         </div>
         <div class="govuk-header__content">
@@ -107,7 +105,7 @@ Create a new prototype file with this template:
       <div class="govuk-phase-banner">
         <p class="govuk-phase-banner__content">
           <strong class="govuk-tag govuk-phase-banner__content__tag"
-            >Beta</strong
+            >Prototype</strong
           >
           <span class="govuk-phase-banner__text">
             This is a new service – your
@@ -125,6 +123,14 @@ Create a new prototype file with this template:
     <!-- Footer -->
     <footer class="govuk-footer">
       <div class="govuk-width-container">
+        <img
+          src="https://gov-uk-frontend-two.vercel.app/assets/images/govuk-crown-footer.svg"
+          alt=""
+          aria-hidden="true"
+          class="govuk-footer__crown"
+          width="32"
+          height="30"
+        />
         <div class="govuk-footer__navigation">
           <div class="govuk-footer__section govuk-grid-column-two-thirds">
             <h2 class="govuk-footer__heading govuk-heading-m">
