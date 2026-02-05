@@ -309,11 +309,17 @@ export default function Home() {
             }}
           >
             {`<!DOCTYPE html>
-<html lang="en" class="govuk-template">
+<html lang="en" class="govuk-template govuk-template--rebranded">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d70b8">
   <title>My Prototype</title>
+  <link rel="icon" sizes="48x48" href="${baseUrl}/assets/rebrand/images/favicon.ico">
+  <link rel="icon" sizes="any" href="${baseUrl}/assets/rebrand/images/favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="${baseUrl}/assets/rebrand/images/govuk-icon-mask.svg" color="#1d70b8">
+  <link rel="apple-touch-icon" href="${baseUrl}/assets/rebrand/images/govuk-icon-180.png">
+  <link rel="manifest" href="${baseUrl}/assets/rebrand/manifest.json">
   <link
     rel="stylesheet"
     href="${baseUrl}/stylesheets/govuk-frontend-5.14.0.min.css"
